@@ -1,0 +1,14 @@
+{
+  "method": "ridge",
+  "terms": [
+    ["ico_tlow"],
+    ["enthalpy_difference"],
+    ["variance"],
+    ["minority_fraction"],
+    ["minority_fraction", "Electronegativity_difference"],
+    ["minority_fraction", "tg"],
+    ["variance", "enthalpy_difference"],
+    ["minority_fraction", "AtomicWeight_composition_average"]
+  ],
+  "lambda_power": -4
+}
