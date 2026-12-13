@@ -130,7 +130,7 @@ The archived predictions reproduce the `records.json` fraction exactly:
 
 The new MSE is the sum of 232 rational squared residuals divided by 232. Its reduced numerator has 6,956 digits and its denominator 6,957. The SHA-256 of the ASCII `numerator/denominator` without a newline is `60a8b54219e12a56bf396d9bbbb9fb29ea6ef404b041b77ba01053c878e133da` in both implementations. `verify.py --exact` prints the full fractions, including the fold and system scores rounded here for readability. The strict comparison precedes conversion to floating point. Standard, optimized and doubly optimized runs with bytecode writing disabled give byte-identical reports.
 
-The unmodified checker returns `valid: true`, `improves_record: true`, level A, milestone L3. See [the complete verdict](trace/verification.jsonl).
+The unmodified checker returns `valid: true`, `improves_record: true`, level A, milestone L3. See [the complete verdict](trace/checker_verdict.json).
 
 ## References
 

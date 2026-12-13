@@ -2,7 +2,7 @@
 
 Eight-term ridge regression reduces pooled squared log-rate error from **0.04988358 to 0.03018794** (exact checker score `0.030187938338979436`, −39.48%) in the frozen 20-fold replay. The official result is **L3**. The gains are concentrated in Cu–Mg, Cu–Zr and Ni–Zr; this is not evidence of universal transfer.
 
-Only `submission/forecast.json` belongs in the submission directory. [Proof.md](Proof.md) gives the physical motivation, per-fold and per-system results, and model-selection limitations. [The verdict](trace/verification.jsonl) is the unmodified checker's one-line output.
+Only `submission/forecast.json` belongs in the submission directory. [Proof.md](Proof.md) gives the physical motivation, per-fold and per-system results, and model-selection limitations. [The verdict](trace/checker_verdict.json) is the unmodified checker's one-line output, and [trace/verification.jsonl](trace/verification.jsonl) contains the redacted research and verification trajectory.
 
 ## Reproduce
 
